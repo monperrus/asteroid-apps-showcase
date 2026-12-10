@@ -1,4 +1,4 @@
-# Apps for a Huawei Watch 2 running AsteroidOS
+# Cool apps for an AsteroidOS watch
 
 The cool things we built for one smartwatch:
 a Huawei Watch 2 (`sawfish`, 390×390 round screen) running
@@ -21,9 +21,14 @@ workspace for now.
 
 ## The watch as a remote
 
-- **Presenter** — the watch as a slide clicker: its buttons move the laptop's
-  slides over Bluetooth Low Energy.
+- **Presenter** — give your talk from your wrist. Press the watch's upper
+  button and the slide moves on; the lower one goes back. No clicker to
+  forget, no app on the laptop's side beyond a small script: the keys go to
+  whatever has focus, so LibreOffice Impress, PDF viewers, Google Slides and
+  reveal.js all follow, over Bluetooth Low Energy.
   [monperrus/asteroid-presenter](https://github.com/monperrus/asteroid-presenter)
+
+  <img src="screenshots/presenter.svg" width="600" alt="Press the watch's upper button: the laptop gets Page Down over Bluetooth LE and the slide moves on">
 
 - **Autolock** — the laptop locks its screen when the watch walks out of
   Bluetooth range.
