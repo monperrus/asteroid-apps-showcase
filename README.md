@@ -49,6 +49,9 @@ workspace for now.
   that have not expired, one page of details, one page with the boarding-pass
   barcode drawn module by module so it scans at the gate. The watch itself
   unpacks the passes and encodes the Aztec and QR codes.
+  [monperrus/asteroid-passes](https://github.com/monperrus/asteroid-passes)
+
+  <img src="screenshots/passes-list.png" width="200" alt="Passes: the list of valid passes"> <img src="screenshots/passes-details.png" width="200" alt="Passes: a boarding pass's details"> <img src="screenshots/passes-code.png" width="200" alt="Passes: the Aztec code">
 
 - **Local music** — an MP3 player for files stored on the watch, played on
   Bluetooth headphones, with no phone.
@@ -66,6 +69,10 @@ workspace for now.
 
 - **Orbit** — a two-button arcade game for the round screen: you orbit the
   centre on three rings, dodge shards and walls, pick up gems.
+  **[Play it in your browser](https://monperrus.github.io/asteroid-orbit/web/)** ·
+  [monperrus/asteroid-orbit](https://github.com/monperrus/asteroid-orbit)
+
+  <img src="screenshots/orbit.png" width="200" alt="Orbit: the player dot on the middle ring, gems, shards and a red wall">
 
 ## Under the hood
 
