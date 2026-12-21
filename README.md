@@ -86,7 +86,11 @@ The system work that makes these apps possible on this watch:
 - [asteroid-ble-shell](https://github.com/monperrus/asteroid-ble-shell) — a
   shell, file transfer and app installer over Bluetooth Low Energy.
 - [asteroid-bt-tether](https://github.com/monperrus/asteroid-bt-tether) — the
-  watch uses the phone's internet over Bluetooth.
+  watch uses the phone's internet over Bluetooth. The **Tether** app switches
+  it on and off and meters it: time on, data down and up, the watch's mean
+  current since START. Tethering is off after every boot.
+
+  <img src="screenshots/tether.png" width="200" alt="Tether, connected: time on, the phone's address, data down and up, battery">
 - [asteroid-sawfish-gps](https://github.com/monperrus/asteroid-sawfish-gps) and
   [sawfish-shd](https://github.com/monperrus/sawfish-shd) — GPS behind the
   sensor hub: the protocol, all-day tracking, time to first fix.
